@@ -73,24 +73,26 @@ function resetTime(v) {
 }
 const isExpired = (v) => resetTime(v) <= Date.now();
 
-function fmtAgo(ts) {
-  if (!ts) return '';
-  const s = Math.max(0, Math.round((Date.now() - ts) / 1000));
-  const m = Math.floor(s / 60);
+function updatedAgo(at) {
+  if (!Number.isFinite(at)) return '';
+  const seconds = Math.max(0, Math.floor((Date.now() - at) / 1000));
+  const minutes = Math.floor(seconds / 60);
   let elapsed;
-  if (s < 60) elapsed = s + t('time_secs');
-  else if (m < 60) elapsed = m + t('time_mins');
-  else elapsed = Math.floor(m / 60) + t('time_hours') + ' ' + (m % 60) + t('time_mins');
+  if (seconds < 60) elapsed = seconds + t('time_secs');
+  else if (minutes < 60) elapsed = minutes + t('time_mins');
+  else elapsed = Math.floor(minutes / 60) + t('time_hours') + ' ' + (minutes % 60) + t('time_mins');
   return t('updated_ago').replace('{elapsed}', elapsed);
 }
 
 let lastTs = null;
 
 function tickLastUpdate() {
-  document.getElementById('last-update').textContent = fmtAgo(lastTs);
+  const updated = updatedAgo(lastTs);
+  const label = document.getElementById('last-update');
+  // Updating the elapsed time every second should not interrupt screen readers.
+  label.setAttribute('aria-live', updated ? 'off' : 'polite');
+  if (label.textContent !== updated) label.textContent = updated;
 }
-
-setInterval(tickLastUpdate, 1000);
 
 /* ── Barra de progresso ── */
 function setBar(barEl, pct) {
@@ -313,6 +315,7 @@ I18N.load().then(() => chrome.storage.local.get('claudeUsage', ({ claudeUsage })
   I18N.bindSelect(document.getElementById('language'));
   applyTheme(document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark');
   render(claudeUsage ?? null);
+  setInterval(tickLastUpdate, 1000);
 
   if (!hasUsage(claudeUsage) || needsRefresh(claudeUsage)) {
     refreshUsage();
