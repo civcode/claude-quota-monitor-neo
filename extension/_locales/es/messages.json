@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Muestra cuánto has usado de tu cuota de Claude.ai directamente en la barra de herramientas del navegador."
+  },
+  "session_label": {
+    "message": "Sesión actual (5 h)"
+  },
+  "weekly_label": {
+    "message": "Semanal (7 días)"
+  },
+  "resets_in": {
+    "message": "Se restablece en"
+  },
+  "view_quota_btn": {
+    "message": "Ver cuota en claude.ai"
+  },
+  "no_data_hint": {
+    "message": "Aún no hay datos. Abre claude.ai para obtener los datos de tu cuota."
+  },
+  "updated_ago": {
+    "message": "Actualizado hace {elapsed}"
+  },
+  "value_used": {
+    "message": "Uso: {value}"
+  },
+  "percent_used": {
+    "message": "{percent} usado"
+  },
+  "remaining": {
+    "message": "restantes"
+  },
+  "now": {
+    "message": "ahora"
+  },
+  "time_secs": {
+    "message": " s"
+  },
+  "refresh_title": {
+    "message": "Actualizar ahora"
+  },
+  "weekly_all_models": {
+    "message": "Todos los modelos"
+  },
+  "time_days": {
+    "message": "d"
+  },
+  "time_hours": {
+    "message": "h"
+  },
+  "time_mins": {
+    "message": "m"
+  },
+  "theme_to_light": {
+    "message": "Cambiar a modo claro"
+  },
+  "theme_to_dark": {
+    "message": "Cambiar a modo oscuro"
+  },
+  "balance_label": {
+    "message": "Créditos disponibles"
+  },
+  "extra_usage_label": {
+    "message": "Créditos de uso"
+  },
+  "extra_usage_limit": {
+    "message": "límite"
+  },
+  "refresh_checking": {
+    "message": "Comprobando el uso de Claude…"
+  },
+  "refresh_sign_in": {
+    "message": "Inicia sesión en Claude.ai y actualiza."
+  },
+  "refresh_response_error": {
+    "message": "Claude devolvió datos de uso incompatibles."
+  },
+  "refresh_request_error": {
+    "message": "No se pudo actualizar el uso. Recarga la pestaña de Claude.ai y vuelve a intentarlo."
+  },
+  "awaiting_reset": {
+    "message": "Esperando el siguiente periodo"
+  },
+  "language_auto": {
+    "message": "Automático"
+  },
+  "language_label": {
+    "message": "Idioma"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "يعرض استخدام حصتك في Claude.ai مباشرةً في شريط أدوات المتصفح."
+  },
+  "session_label": {
+    "message": "الجلسة الحالية (5 ساعات)"
+  },
+  "weekly_label": {
+    "message": "أسبوعي (7 أيام)"
+  },
+  "resets_in": {
+    "message": "إعادة التعيين بعد"
+  },
+  "view_quota_btn": {
+    "message": "عرض الحصة على claude.ai"
+  },
+  "no_data_hint": {
+    "message": "لا توجد بيانات بعد. افتح claude.ai لجلب بيانات حصتك."
+  },
+  "updated_ago": {
+    "message": "آخر تحديث قبل {elapsed}"
+  },
+  "value_used": {
+    "message": "تم استخدام {value}"
+  },
+  "percent_used": {
+    "message": "تم استخدام {percent}"
+  },
+  "remaining": {
+    "message": "متبقي"
+  },
+  "now": {
+    "message": "الآن"
+  },
+  "time_secs": {
+    "message": "ث"
+  },
+  "refresh_title": {
+    "message": "تحديث الآن"
+  },
+  "weekly_all_models": {
+    "message": "جميع النماذج"
+  },
+  "time_days": {
+    "message": "ي"
+  },
+  "time_hours": {
+    "message": "س"
+  },
+  "time_mins": {
+    "message": "د"
+  },
+  "theme_to_light": {
+    "message": "التبديل إلى الوضع الفاتح"
+  },
+  "theme_to_dark": {
+    "message": "التبديل إلى الوضع الداكن"
+  },
+  "balance_label": {
+    "message": "الاعتمادات المتاحة"
+  },
+  "extra_usage_label": {
+    "message": "اعتمادات الاستخدام"
+  },
+  "extra_usage_limit": {
+    "message": "حد"
+  },
+  "refresh_checking": {
+    "message": "جارٍ التحقق من استخدام Claude…"
+  },
+  "refresh_sign_in": {
+    "message": "سجّل الدخول إلى Claude.ai ثم حدّث."
+  },
+  "refresh_response_error": {
+    "message": "أعاد Claude بيانات استخدام غير مدعومة."
+  },
+  "refresh_request_error": {
+    "message": "تعذّر تحديث الاستخدام. أعد تحميل تبويب Claude.ai وحاول مجددًا."
+  },
+  "awaiting_reset": {
+    "message": "في انتظار فترة جديدة"
+  },
+  "language_auto": {
+    "message": "تلقائي"
+  },
+  "language_label": {
+    "message": "اللغة"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Affiche l'utilisation de votre quota Claude.ai directement dans la barre d'outils du navigateur."
+  },
+  "session_label": {
+    "message": "Session actuelle (5 h)"
+  },
+  "weekly_label": {
+    "message": "Hebdomadaire (7 jours)"
+  },
+  "resets_in": {
+    "message": "Réinitialisation dans"
+  },
+  "view_quota_btn": {
+    "message": "Voir le quota sur claude.ai"
+  },
+  "no_data_hint": {
+    "message": "Aucune donnée pour le moment. Ouvrez claude.ai pour récupérer les données de votre quota."
+  },
+  "updated_ago": {
+    "message": "Mise à jour il y a {elapsed}"
+  },
+  "value_used": {
+    "message": "Utilisé : {value}"
+  },
+  "percent_used": {
+    "message": "Part utilisée : {percent}"
+  },
+  "remaining": {
+    "message": "restants"
+  },
+  "now": {
+    "message": "maintenant"
+  },
+  "time_secs": {
+    "message": " s"
+  },
+  "refresh_title": {
+    "message": "Actualiser maintenant"
+  },
+  "weekly_all_models": {
+    "message": "Tous les modèles"
+  },
+  "time_days": {
+    "message": " j"
+  },
+  "time_hours": {
+    "message": " h"
+  },
+  "time_mins": {
+    "message": " min"
+  },
+  "theme_to_light": {
+    "message": "Passer au mode clair"
+  },
+  "theme_to_dark": {
+    "message": "Passer au mode sombre"
+  },
+  "balance_label": {
+    "message": "Crédits disponibles"
+  },
+  "extra_usage_label": {
+    "message": "Crédits d'utilisation"
+  },
+  "extra_usage_limit": {
+    "message": "limite"
+  },
+  "refresh_checking": {
+    "message": "Vérification de l’utilisation de Claude…"
+  },
+  "refresh_sign_in": {
+    "message": "Connectez-vous à Claude.ai et actualisez."
+  },
+  "refresh_response_error": {
+    "message": "Claude a renvoyé des données d’utilisation incompatibles."
+  },
+  "refresh_request_error": {
+    "message": "Impossible d’actualiser. Rechargez l’onglet Claude.ai et réessayez."
+  },
+  "awaiting_reset": {
+    "message": "En attente d’une nouvelle période"
+  },
+  "language_auto": {
+    "message": "Automatique"
+  },
+  "language_label": {
+    "message": "Langue"
+  }
+}

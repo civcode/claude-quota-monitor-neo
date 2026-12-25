@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Quota Monitor Neo</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <svg class="logo" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect width="32" height="32" rx="7" fill="#0a0a18"/>
+        <defs>
+          <linearGradient id="lg" x1="6" y1="6" x2="26" y2="26" gradientUnits="userSpaceOnUse">
+            <stop offset="0%" stop-color="#a78bfa"/>
+            <stop offset="100%" stop-color="#c058f6"/>
+          </linearGradient>
+        </defs>
+        <circle cx="16" cy="16" r="10.5" stroke="#2e2a72" stroke-width="3.5" fill="none"
+                stroke-dasharray="52.5 13.6" stroke-linecap="round"
+                transform="rotate(25 16 16)"/>
+        <circle cx="16" cy="16" r="10.5" stroke="url(#lg)" stroke-width="3.5" fill="none"
+                stroke-dasharray="34.1 32" stroke-linecap="round"
+                transform="rotate(25 16 16)"/>
+        <circle cx="16" cy="16" r="2" fill="#dcd8f5"/>
+      </svg>
+      <div class="header-text">
+        <div class="header-top">
+          <h1>Claude Quota Monitor Neo</h1>
+          <button id="theme-btn" aria-label="Toggle theme">
+            <!-- Moon: shown in dark mode → click to go light -->
+            <svg class="icon-moon" viewBox="0 0 18 18" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+              <path d="M15.5 11.5A7 7 0 0 1 6.5 2.5a7 7 0 1 0 9 9z"/>
+            </svg>
+            <!-- Sun: shown in light mode → click to go dark -->
+            <svg class="icon-sun" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.8"
+                 stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="9" r="3"/>
+              <line x1="9" y1="1" x2="9" y2="3"/>
+              <line x1="9" y1="15" x2="9" y2="17"/>
+              <line x1="1" y1="9" x2="3" y2="9"/>
+              <line x1="15" y1="9" x2="17" y2="9"/>
+              <line x1="3.2" y1="3.2" x2="4.6" y2="4.6"/>
+              <line x1="13.4" y1="13.4" x2="14.8" y2="14.8"/>
+              <line x1="14.8" y1="3.2" x2="13.4" y2="4.6"/>
+              <line x1="4.6" y1="13.4" x2="3.2" y2="14.8"/>
+            </svg>
+          </button>
+        </div>
+        <div class="header-bottom">
+          <span id="plan" class="badge">—</span>
+          <select id="language" aria-label="Language"></select>
+        </div>
+      </div>
+    </header>
+
+    <section id="data-section" class="hidden">
+
+      <div id="session-row" class="hidden">
+        <!-- Sessão (5h) -->
+        <div class="stat-label" data-i18n="session_label"></div>
+        <div class="bar-wrapper">
+          <div id="bar" class="bar"></div>
+        </div>
+        <div class="bar-meta">
+          <span id="pct-text">—</span>
+          <div class="reset-chip">
+            <span class="muted" data-i18n="resets_in"></span>
+            <span id="reset-text">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Semanal (7d) -->
+      <div id="weekly-row" class="weekly-row hidden">
+        <div class="stat-label" data-i18n="weekly_label"></div>
+
+        <!-- Todos os modelos -->
+        <div class="weekly-category">
+          <div class="weekly-cat-label" data-i18n="weekly_all_models"></div>
+          <div class="bar-wrapper bar-wrapper--sm">
+            <div id="bar-weekly" class="bar bar--sm"></div>
+          </div>
+          <div class="bar-meta">
+            <span id="weekly-pct-text" class="small">—</span>
+            <span id="weekly-reset-text" class="muted small">—</span>
+          </div>
+        </div>
+
+        <!-- Categorias por modelo (Fable, Sonnet, Opus, etc.) — injetadas dinamicamente -->
+        <div id="weekly-scoped-container"></div>
+      </div>
+
+      <!-- Créditos de uso -->
+      <div id="extra-usage-row" class="weekly-row hidden">
+        <button id="extra-usage-toggle" class="extra-usage-header">
+          <div class="stat-label" data-i18n="extra_usage_label"></div>
+          <svg id="extra-usage-chevron" viewBox="0 0 12 12" fill="none" stroke="currentColor"
+               stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="2,4 6,8 10,4"/>
+          </svg>
+        </button>
+        <div id="extra-usage-body">
+          <div class="bar-wrapper bar-wrapper--sm">
+            <div id="bar-extra-usage" class="bar bar--sm bar--extra"></div>
+          </div>
+          <div class="bar-meta">
+            <span id="extra-usage-amount-text" class="small">—</span>
+            <span id="extra-usage-limit-text" class="muted small">—</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Prepaid credit balance -->
+      <div id="balance-row" class="bar-meta hidden">
+        <span class="muted small" data-i18n="balance_label"></span>
+        <strong id="balance-text" class="small"></strong>
+      </div>
+
+      <div class="update-row">
+        <span id="last-update" class="muted small"></span>
+        <button id="sync-btn" data-i18n-title="refresh_title">
+          <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M16 3v4.5H11.5"/>
+            <path d="M2 15v-4.5H6.5"/>
+            <path d="M3.5 9A6.5 6.5 0 0 1 14.5 5.2"/>
+            <path d="M14.5 9A6.5 6.5 0 0 1 3.5 12.8"/>
+          </svg>
+        </button>
+      </div>
+    </section>
+
+    <section id="empty-section">
+      <p class="hint" id="no-data-hint"></p>
+      <button id="retry-btn" type="button" data-i18n="refresh_title"></button>
+    </section>
+
+    <p id="refresh-feedback" class="muted small hidden" role="status"></p>
+    <footer>
+      <button id="refresh-btn" data-i18n="view_quota_btn"></button>
+    </footer>
+  </div>
+  <script src="i18n.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

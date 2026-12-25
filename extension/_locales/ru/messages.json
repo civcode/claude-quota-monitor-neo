@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Отображает использование квоты Claude.ai прямо на панели инструментов браузера."
+  },
+  "session_label": {
+    "message": "Текущий сеанс (5 ч)"
+  },
+  "weekly_label": {
+    "message": "За неделю (7 дней)"
+  },
+  "resets_in": {
+    "message": "сброс через"
+  },
+  "view_quota_btn": {
+    "message": "Посмотреть квоту на claude.ai"
+  },
+  "no_data_hint": {
+    "message": "Нет данных. Откройте claude.ai для получения данных о квоте."
+  },
+  "updated_ago": {
+    "message": "Обновлено {elapsed} назад"
+  },
+  "value_used": {
+    "message": "Использовано {value}"
+  },
+  "percent_used": {
+    "message": "Использовано {percent}"
+  },
+  "remaining": {
+    "message": "осталось"
+  },
+  "now": {
+    "message": "сейчас"
+  },
+  "time_secs": {
+    "message": " с"
+  },
+  "refresh_title": {
+    "message": "Обновить сейчас"
+  },
+  "weekly_all_models": {
+    "message": "Все модели"
+  },
+  "time_days": {
+    "message": " дн."
+  },
+  "time_hours": {
+    "message": " ч"
+  },
+  "time_mins": {
+    "message": " мин"
+  },
+  "theme_to_light": {
+    "message": "Переключить на светлую тему"
+  },
+  "theme_to_dark": {
+    "message": "Переключить на тёмную тему"
+  },
+  "balance_label": {
+    "message": "Доступные кредиты"
+  },
+  "extra_usage_label": {
+    "message": "Кредиты на использование"
+  },
+  "extra_usage_limit": {
+    "message": "лимит"
+  },
+  "refresh_checking": {
+    "message": "Проверяем данные об использовании Claude…"
+  },
+  "refresh_sign_in": {
+    "message": "Войдите на Claude.ai и обновите данные."
+  },
+  "refresh_response_error": {
+    "message": "Claude вернул данные об использовании в неподдерживаемом формате."
+  },
+  "refresh_request_error": {
+    "message": "Не удалось обновить данные. Перезагрузите вкладку Claude.ai и повторите попытку."
+  },
+  "awaiting_reset": {
+    "message": "Ожидание нового периода"
+  },
+  "language_auto": {
+    "message": "Автоматически"
+  },
+  "language_label": {
+    "message": "Язык"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Shows your Claude.ai quota usage directly in the browser toolbar."
+  },
+  "session_label": {
+    "message": "Current session (5h)"
+  },
+  "weekly_label": {
+    "message": "Weekly (7 days)"
+  },
+  "resets_in": {
+    "message": "resets in"
+  },
+  "view_quota_btn": {
+    "message": "View quota on claude.ai"
+  },
+  "no_data_hint": {
+    "message": "No data yet. Open claude.ai to capture your quota."
+  },
+  "updated_ago": {
+    "message": "updated {elapsed} ago"
+  },
+  "value_used": {
+    "message": "{value} used"
+  },
+  "percent_used": {
+    "message": "{percent} used"
+  },
+  "remaining": {
+    "message": "remaining"
+  },
+  "now": {
+    "message": "now"
+  },
+  "time_secs": {
+    "message": "s"
+  },
+  "refresh_title": {
+    "message": "Refresh now"
+  },
+  "weekly_all_models": {
+    "message": "All models"
+  },
+  "time_days": {
+    "message": "d"
+  },
+  "time_hours": {
+    "message": "h"
+  },
+  "time_mins": {
+    "message": "m"
+  },
+  "theme_to_light": {
+    "message": "Switch to light mode"
+  },
+  "theme_to_dark": {
+    "message": "Switch to dark mode"
+  },
+  "balance_label": {
+    "message": "Available credits"
+  },
+  "extra_usage_label": {
+    "message": "Usage Credits"
+  },
+  "extra_usage_limit": {
+    "message": "limit"
+  },
+  "refresh_checking": {
+    "message": "Checking Claude usage…"
+  },
+  "refresh_sign_in": {
+    "message": "Sign in to Claude.ai and refresh."
+  },
+  "refresh_response_error": {
+    "message": "Claude returned an unsupported usage response."
+  },
+  "refresh_request_error": {
+    "message": "Could not update usage. Reload your Claude.ai tab and retry."
+  },
+  "awaiting_reset": {
+    "message": "Awaiting new window"
+  },
+  "language_auto": {
+    "message": "Auto"
+  },
+  "language_label": {
+    "message": "Language"
+  }
+}
