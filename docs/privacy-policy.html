@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Privacy policy — Claude Quota Monitor Neo</title>
+    <style>
+      body {
+        max-width: 760px;
+        margin: 48px auto;
+        padding: 0 24px;
+        color: #24272c;
+        font: 16px/1.65 system-ui, sans-serif;
+      }
+
+      h1,
+      h2 {
+        line-height: 1.2;
+      }
+
+      h2 {
+        margin-top: 32px;
+      }
+
+      a {
+        color: #185aae;
+      }
+
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 18px;
+        margin-bottom: 32px;
+      }
+
+      footer {
+        margin-top: 48px;
+        color: #666;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="privacy-policy.html">Privacy policy</a>
+      <a href="https://github.com/civcode/claude-quota-monitor-neo">Source code</a>
+      <a href="https://github.com/civcode/claude-quota-monitor-neo/issues">Support</a>
+    </nav>
+
+    <main>
+      <h1>Privacy policy</h1>
+      <p>Last updated: December 24, 2026</p>
+
+      <h2>Overview</h2>
+      <p>Claude Quota Monitor Neo is a browser extension that displays your Claude usage quota directly in
+        the browser toolbar.</p>
+      <p>&#128274; We do not collect, transmit, or store any personal data on external servers.
+        Everything stays on your device.</p>
+      <p>&#128275; This extension is open source. You can inspect every line of code at
+        <a href="https://github.com/civcode/claude-quota-monitor-neo">github.com/civcode/claude-quota-monitor-neo</a> and verify our privacy practices yourself.</p>
+
+      <h2>What data is accessed</h2>
+      <p>The extension reads quota data from Claude’s own usage endpoint using your existing
+        authenticated browser session:</p>
+      <ul>
+        <li>Your current Claude usage limits</li>
+        <li>Session quota usage percentage and reset time (5-hour window)</li>
+        <li>Weekly quota usage percentage and reset time (7-day window)</li>
+        <li>Any extra Claude credits available beyond your plan limits</li>
+        <li>Your account plan type (for example, Plus)</li>
+      </ul>
+      <p>Your quota data is stored locally on your device using the browser's built-in storage, together
+        with your language and theme choice, and is never sent anywhere else.</p>
+
+      <h2>What we do not do</h2>
+      <ul>
+        <li>We do not collect any personally identifiable information</li>
+        <li>We do not transmit any data to external servers</li>
+        <li>We do not use analytics, tracking pixels, or telemetry</li>
+        <li>We do not share data with third parties</li>
+        <li>We do not read your conversations or any Claude content</li>
+        <li>We do not store data beyond what is necessary to display your quota and remember your settings</li>
+      </ul>
+
+      <h2>Permissions explained</h2>
+      <ul>
+        <li><strong>storage</strong> — saves quota data locally on your device</li>
+        <li><strong>alarms</strong> — schedules background refresh every 10 minutes</li>
+        <li><strong>host permission (claude.ai)</strong> — reads the usage API using your existing Claude sign-in</li>
+      </ul>
+
+      <h2>Third-party services</h2>
+      <p>The extension does not integrate with any third-party services, SDKs, or APIs other than
+        Claude, which you are already signed in to.</p>
+      <p>Our use of information follows the Chrome Web Store User Data Policy, including the Limited Use
+        requirements.</p>
+
+      <h2>Children's privacy</h2>
+      <p>This extension is not directed at children under the age of 13. We do not knowingly collect any
+        information from children.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If we make material changes to this privacy policy, we will update the "Last updated" date at the
+        top of this page. We encourage you to review this page periodically.</p>
+
+      <p>Project page: <a href="https://github.com/civcode/claude-quota-monitor-neo">GitHub</a></p>
+    </main>
+
+    <footer>
+      Claude Quota Monitor Neo
+    </footer>
+  </body>
+</html>

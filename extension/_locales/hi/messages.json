@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "ब्राउज़र के टूलबार में ही दिखाता है कि आपने अपने Claude.ai कोटे का कितना इस्तेमाल किया है।"
+  },
+  "session_label": {
+    "message": "वर्तमान सत्र (5 घंटे)"
+  },
+  "weekly_label": {
+    "message": "साप्ताहिक (7 दिन)"
+  },
+  "resets_in": {
+    "message": "रीसेट होने में बाकी समय:"
+  },
+  "view_quota_btn": {
+    "message": "claude.ai पर कोटा देखें"
+  },
+  "no_data_hint": {
+    "message": "अभी कोई डेटा नहीं है। अपने कोटे की जानकारी पाने के लिए claude.ai खोलें।"
+  },
+  "updated_ago": {
+    "message": "{elapsed} पहले अपडेट किया गया"
+  },
+  "value_used": {
+    "message": "{value} इस्तेमाल हुआ"
+  },
+  "percent_used": {
+    "message": "{percent} इस्तेमाल हुआ"
+  },
+  "remaining": {
+    "message": "शेष"
+  },
+  "now": {
+    "message": "अभी"
+  },
+  "time_secs": {
+    "message": " सेकंड"
+  },
+  "refresh_title": {
+    "message": "अभी रीफ्रेश करें"
+  },
+  "weekly_all_models": {
+    "message": "सभी मॉडल"
+  },
+  "time_days": {
+    "message": " दिन"
+  },
+  "time_hours": {
+    "message": " घं."
+  },
+  "time_mins": {
+    "message": " मिनट"
+  },
+  "theme_to_light": {
+    "message": "लाइट मोड में जाएं"
+  },
+  "theme_to_dark": {
+    "message": "डार्क मोड में जाएं"
+  },
+  "balance_label": {
+    "message": "उपलब्ध क्रेडिट"
+  },
+  "extra_usage_label": {
+    "message": "उपयोग क्रेडिट"
+  },
+  "extra_usage_limit": {
+    "message": "सीमा"
+  },
+  "refresh_checking": {
+    "message": "Claude के उपयोग की जाँच की जा रही है…"
+  },
+  "refresh_sign_in": {
+    "message": "Claude.ai में साइन इन करके रीफ़्रेश करें।"
+  },
+  "refresh_response_error": {
+    "message": "Claude ने असमर्थित उपयोग डेटा लौटाया।"
+  },
+  "refresh_request_error": {
+    "message": "उपयोग अपडेट नहीं हो सका। Claude.ai टैब दोबारा लोड करके कोशिश करें।"
+  },
+  "awaiting_reset": {
+    "message": "नई अवधि की प्रतीक्षा"
+  },
+  "language_auto": {
+    "message": "अपने आप"
+  },
+  "language_label": {
+    "message": "भाषा"
+  }
+}

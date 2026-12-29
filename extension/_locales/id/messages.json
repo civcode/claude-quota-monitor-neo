@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Menampilkan penggunaan kuota Claude.ai langsung di bilah alat browser."
+  },
+  "session_label": {
+    "message": "Sesi saat ini (5 jam)"
+  },
+  "weekly_label": {
+    "message": "Mingguan (7 hari)"
+  },
+  "resets_in": {
+    "message": "direset dalam"
+  },
+  "view_quota_btn": {
+    "message": "Lihat kuota di claude.ai"
+  },
+  "no_data_hint": {
+    "message": "Belum ada data. Buka claude.ai untuk mengambil data kuota Anda."
+  },
+  "updated_ago": {
+    "message": "Diperbarui {elapsed} yang lalu"
+  },
+  "value_used": {
+    "message": "{value} terpakai"
+  },
+  "percent_used": {
+    "message": "{percent} terpakai"
+  },
+  "remaining": {
+    "message": "tersisa"
+  },
+  "now": {
+    "message": "sekarang"
+  },
+  "time_secs": {
+    "message": " dtk"
+  },
+  "refresh_title": {
+    "message": "Segarkan sekarang"
+  },
+  "weekly_all_models": {
+    "message": "Semua model"
+  },
+  "time_days": {
+    "message": " hari"
+  },
+  "time_hours": {
+    "message": " jam"
+  },
+  "time_mins": {
+    "message": " mnt"
+  },
+  "theme_to_light": {
+    "message": "Beralih ke mode terang"
+  },
+  "theme_to_dark": {
+    "message": "Beralih ke mode gelap"
+  },
+  "balance_label": {
+    "message": "Kredit tersedia"
+  },
+  "extra_usage_label": {
+    "message": "Kredit penggunaan"
+  },
+  "extra_usage_limit": {
+    "message": "batas"
+  },
+  "refresh_checking": {
+    "message": "Memeriksa pemakaian Claude…"
+  },
+  "refresh_sign_in": {
+    "message": "Masuk ke Claude.ai dan segarkan."
+  },
+  "refresh_response_error": {
+    "message": "Claude mengembalikan data penggunaan yang tidak didukung."
+  },
+  "refresh_request_error": {
+    "message": "Gagal memperbarui penggunaan. Muat ulang tab Claude.ai dan coba lagi."
+  },
+  "awaiting_reset": {
+    "message": "Menunggu periode baru"
+  },
+  "language_auto": {
+    "message": "Otomatis"
+  },
+  "language_label": {
+    "message": "Bahasa"
+  }
+}

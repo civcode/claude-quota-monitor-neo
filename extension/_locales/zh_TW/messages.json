@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "直接在瀏覽器工具列顯示你的 Claude.ai 配額使用情形。"
+  },
+  "session_label": {
+    "message": "目前的工作階段（5 小時）"
+  },
+  "weekly_label": {
+    "message": "每週（7 天）"
+  },
+  "resets_in": {
+    "message": "距離重設還有"
+  },
+  "view_quota_btn": {
+    "message": "在 claude.ai 查看配額"
+  },
+  "no_data_hint": {
+    "message": "目前還沒有資料。請開啟 claude.ai 以取得你的配額資料。"
+  },
+  "updated_ago": {
+    "message": "{elapsed}前更新"
+  },
+  "value_used": {
+    "message": "已使用 {value}"
+  },
+  "percent_used": {
+    "message": "已使用 {percent}"
+  },
+  "remaining": {
+    "message": "剩餘"
+  },
+  "now": {
+    "message": "現在"
+  },
+  "time_secs": {
+    "message": " 秒"
+  },
+  "refresh_title": {
+    "message": "立即重新整理"
+  },
+  "weekly_all_models": {
+    "message": "所有模型"
+  },
+  "time_days": {
+    "message": " 天"
+  },
+  "time_hours": {
+    "message": " 小時"
+  },
+  "time_mins": {
+    "message": " 分鐘"
+  },
+  "theme_to_light": {
+    "message": "切換為淺色模式"
+  },
+  "theme_to_dark": {
+    "message": "切換為深色模式"
+  },
+  "balance_label": {
+    "message": "可用點數"
+  },
+  "extra_usage_label": {
+    "message": "使用點數"
+  },
+  "extra_usage_limit": {
+    "message": "上限"
+  },
+  "refresh_checking": {
+    "message": "正在查詢 Claude 用量…"
+  },
+  "refresh_sign_in": {
+    "message": "請登入 Claude.ai，再重新整理。"
+  },
+  "refresh_response_error": {
+    "message": "Claude 傳回的用量資料格式不受支援。"
+  },
+  "refresh_request_error": {
+    "message": "無法更新用量。請重新載入 Claude.ai 分頁，然後再試一次。"
+  },
+  "awaiting_reset": {
+    "message": "等待下一個週期"
+  },
+  "language_auto": {
+    "message": "自動"
+  },
+  "language_label": {
+    "message": "語言"
+  }
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Chrome Web Store screenshot (1280x800)</title>
+<style>
+  body {
+    margin: 0;
+    width: 1280px;
+    height: 800px;
+    display: grid;
+    place-items: center;
+    /* first layer is on top: dots, two glows, base colour */
+    background:
+      radial-gradient(circle, rgba(0,0,0,.08) 1.5px, transparent 2px) 0 0 / 56px 56px,
+      radial-gradient(circle at 15% 10%, rgba(167,139,250,.32), transparent 40%),
+      radial-gradient(circle at 85% 85%, rgba(56,160,220,.24), transparent 42%),
+      #f3f5f7;
+  }
+  img {
+    width: 580px; /* popup is 290px wide, shown at 2x */
+    border-radius: 28px;
+    box-shadow: 0 34px 80px rgba(0,0,0,.26), 0 8px 22px rgba(0,0,0,.12);
+  }
+</style>
+</head>
+<body>
+  <img src="popup.png" alt="Extension popup">
+</body>
+</html>

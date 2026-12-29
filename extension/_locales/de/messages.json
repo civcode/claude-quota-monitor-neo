@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Zeigt direkt in der Browser-Symbolleiste, wie viel von deinem Claude.ai-Kontingent du verbraucht hast."
+  },
+  "session_label": {
+    "message": "Aktuelle Sitzung (5 Std.)"
+  },
+  "weekly_label": {
+    "message": "Wöchentlich (7 Tage)"
+  },
+  "resets_in": {
+    "message": "Reset in"
+  },
+  "view_quota_btn": {
+    "message": "Kontingent auf claude.ai ansehen"
+  },
+  "no_data_hint": {
+    "message": "Noch keine Daten. Öffne claude.ai, um dein Kontingent zu erfassen."
+  },
+  "updated_ago": {
+    "message": "vor {elapsed} aktualisiert"
+  },
+  "value_used": {
+    "message": "{value} verbraucht"
+  },
+  "percent_used": {
+    "message": "{percent} verbraucht"
+  },
+  "remaining": {
+    "message": "übrig"
+  },
+  "now": {
+    "message": "jetzt"
+  },
+  "time_secs": {
+    "message": " s"
+  },
+  "refresh_title": {
+    "message": "Jetzt aktualisieren"
+  },
+  "weekly_all_models": {
+    "message": "Alle Modelle"
+  },
+  "time_days": {
+    "message": " T"
+  },
+  "time_hours": {
+    "message": " h"
+  },
+  "time_mins": {
+    "message": " min"
+  },
+  "theme_to_light": {
+    "message": "Zum hellen Design wechseln"
+  },
+  "theme_to_dark": {
+    "message": "Zum dunklen Design wechseln"
+  },
+  "balance_label": {
+    "message": "Verfügbare Credits"
+  },
+  "extra_usage_label": {
+    "message": "Nutzungsguthaben"
+  },
+  "extra_usage_limit": {
+    "message": "Limit"
+  },
+  "refresh_checking": {
+    "message": "Claude-Nutzung wird geprüft…"
+  },
+  "refresh_sign_in": {
+    "message": "Melde dich bei Claude.ai an und aktualisiere."
+  },
+  "refresh_response_error": {
+    "message": "Claude hat Nutzungsdaten in einem nicht unterstützten Format zurückgegeben."
+  },
+  "refresh_request_error": {
+    "message": "Aktualisierung fehlgeschlagen. Lade den Claude.ai-Tab neu und versuche es erneut."
+  },
+  "awaiting_reset": {
+    "message": "Warte auf neues Zeitfenster"
+  },
+  "language_auto": {
+    "message": "Automatisch"
+  },
+  "language_label": {
+    "message": "Sprache"
+  }
+}

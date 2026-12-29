@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "Mostra o uso da sua cota do Claude.ai diretamente na barra de ferramentas do navegador."
+  },
+  "session_label": {
+    "message": "Sessão atual (5h)"
+  },
+  "weekly_label": {
+    "message": "Semanal (7 dias)"
+  },
+  "resets_in": {
+    "message": "reinicia em"
+  },
+  "view_quota_btn": {
+    "message": "Ver cota em claude.ai"
+  },
+  "no_data_hint": {
+    "message": "Ainda não há dados. Abra o claude.ai para obter os dados da sua cota."
+  },
+  "updated_ago": {
+    "message": "Atualizado há {elapsed}"
+  },
+  "value_used": {
+    "message": "Uso: {value}"
+  },
+  "percent_used": {
+    "message": "{percent} usado"
+  },
+  "remaining": {
+    "message": "restantes"
+  },
+  "now": {
+    "message": "agora"
+  },
+  "time_secs": {
+    "message": " s"
+  },
+  "refresh_title": {
+    "message": "Atualizar agora"
+  },
+  "weekly_all_models": {
+    "message": "Todos os modelos"
+  },
+  "time_days": {
+    "message": "d"
+  },
+  "time_hours": {
+    "message": "h"
+  },
+  "time_mins": {
+    "message": "m"
+  },
+  "theme_to_light": {
+    "message": "Mudar para tema claro"
+  },
+  "theme_to_dark": {
+    "message": "Mudar para tema escuro"
+  },
+  "balance_label": {
+    "message": "Créditos disponíveis"
+  },
+  "extra_usage_label": {
+    "message": "Créditos de uso"
+  },
+  "extra_usage_limit": {
+    "message": "limite"
+  },
+  "refresh_checking": {
+    "message": "Verificando o uso do Claude…"
+  },
+  "refresh_sign_in": {
+    "message": "Entre em Claude.ai e atualize."
+  },
+  "refresh_response_error": {
+    "message": "O Claude retornou dados de uso incompatíveis."
+  },
+  "refresh_request_error": {
+    "message": "Não foi possível atualizar o uso. Recarregue a aba do Claude.ai e tente novamente."
+  },
+  "awaiting_reset": {
+    "message": "Aguardando novo período"
+  },
+  "language_auto": {
+    "message": "Automático"
+  },
+  "language_label": {
+    "message": "Idioma"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "ext_name": {
+    "message": "Claude Quota Monitor Neo"
+  },
+  "ext_description": {
+    "message": "ব্রাউজারের টুলবারেই আপনার Claude.ai কোটার কতটা ব্যবহৃত হয়েছে তা দেখায়।"
+  },
+  "session_label": {
+    "message": "বর্তমান সেশন (৫ ঘণ্টা)"
+  },
+  "weekly_label": {
+    "message": "সাপ্তাহিক (৭ দিন)"
+  },
+  "resets_in": {
+    "message": "রিসেট হতে বাকি:"
+  },
+  "view_quota_btn": {
+    "message": "claude.ai-তে কোটা দেখুন"
+  },
+  "no_data_hint": {
+    "message": "এখনো কোনো তথ্য নেই। কোটার তথ্য পেতে claude.ai খুলুন।"
+  },
+  "updated_ago": {
+    "message": "শেষ আপডেট: {elapsed} আগে"
+  },
+  "value_used": {
+    "message": "{value} ব্যবহৃত"
+  },
+  "percent_used": {
+    "message": "{percent} ব্যবহৃত"
+  },
+  "remaining": {
+    "message": "বাকি"
+  },
+  "now": {
+    "message": "এখনই"
+  },
+  "time_secs": {
+    "message": " সেকেন্ড"
+  },
+  "refresh_title": {
+    "message": "এখনই রিফ্রেশ করুন"
+  },
+  "weekly_all_models": {
+    "message": "সব মডেল"
+  },
+  "time_days": {
+    "message": " দিন"
+  },
+  "time_hours": {
+    "message": " ঘণ্টা"
+  },
+  "time_mins": {
+    "message": " মিনিট"
+  },
+  "theme_to_light": {
+    "message": "লাইট মোডে যান"
+  },
+  "theme_to_dark": {
+    "message": "ডার্ক মোডে যান"
+  },
+  "balance_label": {
+    "message": "উপলব্ধ ক্রেডিট"
+  },
+  "extra_usage_label": {
+    "message": "ব্যবহারের ক্রেডিট"
+  },
+  "extra_usage_limit": {
+    "message": "সীমা"
+  },
+  "refresh_checking": {
+    "message": "Claude ব্যবহারের তথ্য যাচাই করা হচ্ছে…"
+  },
+  "refresh_sign_in": {
+    "message": "Claude.ai-এ সাইন ইন করে রিফ্রেশ করুন।"
+  },
+  "refresh_response_error": {
+    "message": "Claude অসমর্থিত ব্যবহারের তথ্য পাঠিয়েছে।"
+  },
+  "refresh_request_error": {
+    "message": "ব্যবহার আপডেট করা যায়নি। Claude.ai ট্যাব পুনরায় লোড করে চেষ্টা করুন।"
+  },
+  "awaiting_reset": {
+    "message": "নতুন সময়সীমার অপেক্ষা"
+  },
+  "language_auto": {
+    "message": "স্বয়ংক্রিয়"
+  },
+  "language_label": {
+    "message": "ভাষা"
+  }
+}
